@@ -31,8 +31,15 @@ img {
 }
 
 #maps {
-	margin: auto;
-	display: block;
+	{
+    display: block;
+    vertical-align: middle;
+    margin: 0 auto;
+    max-height: 500px;
+    height: 95%;
+    width: 95%;
+    background-color: black
+  }
 }
 
 
