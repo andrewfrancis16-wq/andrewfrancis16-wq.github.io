@@ -3,7 +3,7 @@ h1 {
 	margin: auto;
 	display: block;
 	text-align: center;
-	padding:20px;
+	padding:50%;
 }
 
 h2 {
@@ -39,7 +39,6 @@ img {
     max-height: 500px;
     height: 95%;
     width: 95%;
-    background-color: black
   }
 }
 
